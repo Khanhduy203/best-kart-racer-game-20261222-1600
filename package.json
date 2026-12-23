@@ -1,0 +1,1 @@
+{"description":"Turbo Tiki Harbor Kart GP — sunset pseudo-3D kart racing, one HTML file, no dependencies.","name":"turbo-tiki-harbor-kart-gp","private":true,"scripts":{"start":"node main.ts"},"type":"module"}
